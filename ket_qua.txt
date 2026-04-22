@@ -1,0 +1,6 @@
+--- DANH SÁCH MÓN HÀNG ---
+- bun cha: 40,000.0 VND
+- banh mi thit: 20,000.0 VND
+------------------------------
+Tổng số tiền: 60,000.0 VND
+Món hàng đắt nhất: bun cha (40,000.0 VND)
